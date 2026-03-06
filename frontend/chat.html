@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="chat-layout">
+    <aside class="sidebar">
+      <h2>Rooms</h2>
+      <div class="room-create">
+        <input type="text" id="room-name" placeholder="New room" />
+        <button id="create-room" class="btn">Create</button>
+      </div>
+      <ul id="rooms"></ul>
+    </aside>
+
+    <main class="chat-main">
+      <header class="chat-header">
+        <h1 id="current-room-name">Select a room</h1>
+        <span id="current-user"></span>
+      </header>
+
+      <section id="messages" class="messages"></section>
+
+      <form id="chat-form" class="chat-form">
+        <input type="text" id="message-input" placeholder="Type a message or use @ai your question" />
+        <label class="checkbox">
+          <input type="checkbox" id="ask-ai" /> Ask AI
+        </label>
+        <button type="submit" class="btn">Send</button>
+      </form>
+    </main>
+  </div>
+
+  <script type="module" src="assets/js/chat.js"></script>
+</body>
+</html>
